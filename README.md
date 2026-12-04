@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0500-keyboard-row) |
 | [0561-array-partition](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0561-array-partition) |
 | [0697-degree-of-an-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0697-degree-of-an-array) |
+| [0704-binary-search](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0766-toeplitz-matrix) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0441-arranging-coins) |
+| [0704-binary-search](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
