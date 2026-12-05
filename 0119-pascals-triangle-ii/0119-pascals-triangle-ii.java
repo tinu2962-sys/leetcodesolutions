@@ -1,13 +1,19 @@
 class Solution {
     public List<Integer> getRow(int rowIndex) {
-        List<Integer> ans=new ArrayList<>();
-        ans.add(1);
+        List<List<Integer>> ans=new ArrayList<>();
+        List<Integer> hm=new ArrayList<>();
+        hm.add(1);
+        ans.add(hm);
         for(int i=1;i<=rowIndex;i++){
-            for(int j=ans.size()-1;j>0;j--){
-                ans.set(j,ans.get(j)+ans.get(j-1));
+            List<Integer> hr=new ArrayList<>();
+            hr.add(1);
+            for(int j=1;j<i;j++){
+                int val=ans.get(i-1).get(j)+ans.get(i-1).get(j-1);
+                hr.add(val);
             }
-            ans.add(1);
+            hr.add(1);
+            ans.add(hr);
         }
-        return ans;
+        return ans.get(rowIndex);
     }
 }
