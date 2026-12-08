@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0035-search-insert-position) |
 | [0051-n-queens](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0066-plus-one) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0349-intersection-of-two-arrays) |
