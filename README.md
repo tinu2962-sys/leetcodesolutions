@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0463-island-perimeter) |
 | [0500-keyboard-row](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0500-keyboard-row) |
+| [0540-single-element-in-a-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0561-array-partition](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0561-array-partition) |
 | [0697-degree-of-an-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0704-binary-search) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0441-arranging-coins) |
+| [0540-single-element-in-a-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
