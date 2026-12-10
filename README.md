@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0766-toeplitz-matrix) |
 | [0819-most-common-word](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0819-most-common-word) |
 | [0867-transpose-matrix](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0867-transpose-matrix) |
+| [0881-boats-to-save-people](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1046-last-stone-weight) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0561-array-partition) |
+| [0881-boats-to-save-people](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0541-reverse-string-ii) |
+| [0881-boats-to-save-people](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
@@ -282,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0561-array-partition) |
+| [0881-boats-to-save-people](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0881-boats-to-save-people) |
 ## Counting Sort
 |  |
 | ------- |
@@ -435,4 +439,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0232-implement-queue-using-stacks) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
