@@ -1,21 +1,18 @@
 class Solution {
     public boolean isValid(String s) {
-        char stack[]=new char[s.length()];
-        int top=-1;
-        for(int i=0;i<s.length();i++){
-            char ch=s.charAt(i);
-            if(ch=='('||ch=='{'||ch=='['){
-                stack[++top]=ch;
+        Stack<Character> hs=new Stack<>();
+        char ch[]=s.toCharArray();
+        for(int i=0;i<ch.length;i++){
+            if(ch[i]=='('||ch[i]=='['||ch[i]=='{'){
+                hs.push(ch[i]);
             }else{
-                if(top==-1){
-                    return false;
-                }
-                char open=stack[top--];
-                if(ch==')'&&open!='('||ch=='}'&&open!='{'||ch==']'&&open!='['){
+                if(hs.isEmpty())return false;
+                char top=hs.pop();
+            if((ch[i]==')'&&top!='(')||(ch[i]==']'&&top!='[')||(ch[i]=='}'&&top!='{')){
                     return false;
                 }
             }
         }
-        return top==-1;
+        return hs.isEmpty();
     }
 }
