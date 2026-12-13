@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0032-longest-valid-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0151-reverse-words-in-a-string) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0119-pascals-triangle-ii) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0032-longest-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0232-implement-queue-using-stacks) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0032-longest-valid-parentheses) |
 ## Linked List
 |  |
 | ------- |
