@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0500-keyboard-row) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0561-array-partition](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0561-array-partition) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0697-degree-of-an-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0713-subarray-product-less-than-k) |
