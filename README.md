@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/2418-sort-the-people) |
 | [3136-valid-word](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/3136-valid-word) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
+| [3794-reverse-string-prefix](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/3794-reverse-string-prefix) |
 ## Array
 |  |
 | ------- |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0541-reverse-string-ii) |
 | [0881-boats-to-save-people](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0977-squares-of-a-sorted-array) |
+| [3794-reverse-string-prefix](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/3794-reverse-string-prefix) |
 ## Binary Search
 |  |
 | ------- |
