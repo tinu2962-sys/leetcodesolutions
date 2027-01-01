@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0268-missing-number) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0171-excel-sheet-column-number) |
+| [0189-rotate-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0258-add-digits) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/tinu2962-sys/leetcodesolutions/tree/master/0287-find-the-duplicate-number) |
